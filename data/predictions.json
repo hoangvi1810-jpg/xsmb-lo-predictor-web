@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-03T20:26:02.338924+07:00",
+  "generated_at": "2026-12-03T23:05:48.422331+07:00",
   "target_date": "2026-12-04",
   "draw_time": "18:15",
-  "now_vn": "2026-12-03T20:26:02.338924+07:00",
+  "now_vn": "2026-12-03T23:05:48.422331+07:00",
   "latest_data_date": "2026-12-03",
   "stale_data_warning": null,
-  "fallback_note": "Da bo sung ket qua 2026-12-03 tu nguon du phong (minhngoc.net.vn).",
+  "fallback_note": null,
   "top3": [
     {
       "rank": 1,
-      "number": 50,
-      "lambda": 0.2764778137207031,
-      "p": 0.24057751893997192,
-      "ev_per_point_vnd": -881.775390625
+      "number": 30,
+      "lambda": 0.27663612365722656,
+      "p": 0.24207308888435364,
+      "ev_per_point_vnd": -869.109375
     },
     {
       "rank": 2,
-      "number": 61,
-      "lambda": 0.27596142888069153,
-      "p": 0.2413930743932724,
-      "ev_per_point_vnd": -923.0859375
+      "number": 39,
+      "lambda": 0.2755206823348999,
+      "p": 0.24026256799697876,
+      "ev_per_point_vnd": -958.345703125
     },
     {
       "rank": 3,
-      "number": 39,
-      "lambda": 0.27544257044792175,
-      "p": 0.24012809991836548,
-      "ev_per_point_vnd": -964.59375
+      "number": 40,
+      "lambda": 0.2753538191318512,
+      "p": 0.23896673321723938,
+      "ev_per_point_vnd": -971.6953125
     }
   ],
   "dan": [
     {
       "rank": 1,
-      "number": 50
-    },
-    {
-      "rank": 2,
-      "number": 61
-    },
-    {
-      "rank": 3,
-      "number": 39
-    },
-    {
-      "rank": 4,
       "number": 30
     },
     {
+      "rank": 2,
+      "number": 39
+    },
+    {
+      "rank": 3,
+      "number": 40
+    },
+    {
+      "rank": 4,
+      "number": 83
+    },
+    {
       "rank": 5,
-      "number": 85
+      "number": 70
     }
   ],
   "baseline": {
