@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-17T06:27:11.920554+07:00",
-  "target_date": "2026-12-17",
+  "generated_at": "2026-12-18T00:13:50.632610+07:00",
+  "target_date": "2026-12-18",
   "draw_time": "18:15",
-  "now_vn": "2026-12-17T06:27:11.920554+07:00",
+  "now_vn": "2026-12-18T00:13:50.632610+07:00",
   "latest_data_date": "2026-12-16",
-  "stale_data_warning": null,
+  "stale_data_warning": "Data is 2 day(s) behind today (2026-12-18); latest available result is 2026-12-16. Refresh the dataset before trusting this prediction.",
   "fallback_note": null,
   "top3": [
     {
       "rank": 1,
       "number": 31,
       "lambda": 0.27475669980049133,
-      "p": 0.2375854253768921,
+      "p": 0.2375853955745697,
       "ev_per_point_vnd": -1019.46484375
     },
     {
       "rank": 2,
       "number": 32,
-      "lambda": 0.274206280708313,
-      "p": 0.2357661873102188,
-      "ev_per_point_vnd": -1063.498046875
+      "lambda": 0.27420634031295776,
+      "p": 0.2357662320137024,
+      "ev_per_point_vnd": -1063.4921875
     },
     {
       "rank": 3,
       "number": 97,
-      "lambda": 0.2738642990589142,
-      "p": 0.23501788079738617,
-      "ev_per_point_vnd": -1090.85546875
+      "lambda": 0.2738642692565918,
+      "p": 0.2350178360939026,
+      "ev_per_point_vnd": -1090.859375
     }
   ],
   "dan": [
