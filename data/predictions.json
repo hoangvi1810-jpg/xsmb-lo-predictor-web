@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T23:47:18.142443+07:00",
+  "generated_at": "2026-12-19T01:24:56.079770+07:00",
   "target_date": "2026-12-19",
   "draw_time": "18:15",
-  "now_vn": "2026-12-18T23:47:18.142443+07:00",
+  "now_vn": "2026-12-19T01:24:56.079770+07:00",
   "latest_data_date": "2026-12-18",
   "stale_data_warning": null,
-  "fallback_note": "Da bo sung ket qua 2026-12-18 tu nguon du phong (minhngoc.net.vn).",
+  "fallback_note": null,
   "top3": [
     {
       "rank": 1,
       "number": 94,
       "lambda": 0.2743169069290161,
-      "p": 0.23906344175338745,
+      "p": 0.23906341195106506,
       "ev_per_point_vnd": -1054.646484375
     },
     {
@@ -24,9 +24,9 @@
     {
       "rank": 3,
       "number": 97,
-      "lambda": 0.2734568119049072,
+      "lambda": 0.27345678210258484,
       "p": 0.23688051104545593,
-      "ev_per_point_vnd": -1123.455078125
+      "ev_per_point_vnd": -1123.45703125
     }
   ],
   "dan": [
