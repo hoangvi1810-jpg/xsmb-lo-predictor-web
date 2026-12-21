@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T03:35:31.953083+07:00",
-  "target_date": "2026-12-21",
+  "generated_at": "2026-12-22T03:15:13.979317+07:00",
+  "target_date": "2026-12-22",
   "draw_time": "18:15",
-  "now_vn": "2026-12-21T03:35:31.953083+07:00",
+  "now_vn": "2026-12-22T03:15:13.979317+07:00",
   "latest_data_date": "2026-12-20",
-  "stale_data_warning": null,
+  "stale_data_warning": "Data is 2 day(s) behind today (2026-12-22); latest available result is 2026-12-20. Refresh the dataset before trusting this prediction.",
   "fallback_note": null,
   "top3": [
     {
@@ -18,14 +18,14 @@
       "rank": 2,
       "number": 94,
       "lambda": 0.2739385664463043,
-      "p": 0.23830679059028625,
+      "p": 0.23830682039260864,
       "ev_per_point_vnd": -1084.9140625
     },
     {
       "rank": 3,
       "number": 97,
       "lambda": 0.2734089195728302,
-      "p": 0.23558111488819122,
+      "p": 0.23558112978935242,
       "ev_per_point_vnd": -1127.287109375
     }
   ],
